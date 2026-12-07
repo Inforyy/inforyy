@@ -13,7 +13,7 @@ I’m passionate about creating reliable, efficient, and user-focused software. 
 - 🌱 Always exploring **cloud computing**, **AI**, and **clean architecture**  
 - 🧩 Passionate about **clean, maintainable code** and **open-source** collaboration  
 - 💬 Ask me about anything related to **JavaScript, PHP, or Python**  
-<!-- - 📫 Reach me at **[dvulker@icloud.com](mailto:dvulker@icloud.com)**   -->
+- 📫 Reach me at **[dvulker@icloud.com](mailto:dvulker@icloud.com)**  
 
 
 ---
